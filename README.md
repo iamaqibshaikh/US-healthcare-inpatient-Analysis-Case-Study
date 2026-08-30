@@ -39,7 +39,8 @@ Analyzed 10,000+ patient admission records across 100 US hospitals to evaluate o
 <details>
 <summary><b>🔍 Click to View: Inpatient Performance & Billing Analytics Dashboard</b></summary>
 <br>
-<img src="images/healthcare_dashboard.png" alt="US Healthcare Dashboard" width="100%">
+<img width="1340" height="723" alt="USCasestudydashboard" src="https://github.com/user-attachments/assets/57d68c72-384c-49c5-99e6-3819ba46329e" />
+
 </details>
 
 ---
